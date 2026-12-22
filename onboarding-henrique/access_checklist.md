@@ -13,7 +13,6 @@
 
     [ ] - Codeen + MCP
 
-
 [Mobile]
 
     [Latam Airlines (eBiz)]
@@ -37,7 +36,6 @@
             [] - Bitrise
             [] - Play Store
             [] - App Store
-
 
 [Backend]
 

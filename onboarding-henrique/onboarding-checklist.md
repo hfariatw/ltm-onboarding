@@ -43,3 +43,10 @@
 
     [ ] - Testing (unit, mutation, E2E)
     [ ] - Monitoring (Grafana, alerts, etc.)
+
+[Do On First 30 days]
+
+    [ ] - Fill your info in the Team Info Tab of the EMP Team Sheet: https://docs.google.com/spreadsheets/d/1u6OMDUcM-1P7P1Jiu1NM9LMJN1XWkQOKwKYNtDNqYPA/edit?gid=0#gid=0
+    [ ] - Define your additional partners and add them to the Team Y Additional tab of the the team sheet
+    [ ] - Facilitar una daily
+    [ ] - Facilitar una retro
