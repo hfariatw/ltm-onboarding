@@ -50,3 +50,8 @@
     [ ] - Define your additional partners and add them to the Team Y Additional tab of the the team sheet
     [ ] - Facilitar una daily
     [ ] - Facilitar una retro
+
+[Do On First 60 days]
+
+    [ ] - Latam Airlines release champion at least once
+    [ ] - Latam Pass release champion at least once
