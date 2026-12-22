@@ -18,6 +18,10 @@
 
     [Latam Airlines (eBiz)]
 
+        [Testing] 
+            [] - TestFlight (iOS)
+            [] - Firebase (Android)
+
         [CI/CD & Release] 
             [] - Bitrise
             [] - Play Store
@@ -25,10 +29,15 @@
 
     [Latam Pass (eLoy)]
 
+        [Testing] 
+            [] - TestFlight (iOS)
+            [] - Firebase (Android)
+
         [CI/CD & Release] 
             [] - Bitrise
             [] - Play Store
             [] - App Store
+
 
 [Backend]
 
