@@ -19,3 +19,5 @@
 
     [X] - Nathalia Temudo: Backend Lead
     [ ] - Thiago Vermelho Buosi: Senior Grade Dev
+
+TODO: Devo acrescentar pessoas de fora aqui?
