@@ -4,10 +4,10 @@
     [X] - Google Suite [Gmail, Drive, Calendar, etc]
     [X] - Slack
     [X] - Jira
+    [X] - Engineering Portal (Docusaurus)
     [ ] - EMP Drive (?)
     [ ] - EMP Confluence (?)
     [ ] - Miro (?)
-    [ ]
 
 [AI]
 
@@ -18,7 +18,17 @@
 
     [Latam Airlines (eBiz)]
 
+        [CI/CD & Release] 
+            [] - Bitrise
+            [] - Play Store
+            [] - App Store
+
     [Latam Pass (eLoy)]
+
+        [CI/CD & Release] 
+            [] - Bitrise
+            [] - Play Store
+            [] - App Store
 
 [Backend]
 
