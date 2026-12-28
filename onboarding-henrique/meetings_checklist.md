@@ -1,6 +1,11 @@
+[Account Leadership]
+
+    [ ] - Lais Gomes (?)
+    [ ] - Mariana Barboza (?)
+
 [EMP Leadership]
 
-    [ ] - Fernando França: EMP Lead (LATAM)
+    [X] - Fernando França: EMP Lead (LATAM)
     [X] - Cecilia Geraldo: Engineering Team Lead
     [X] - Luiz Micci: Product Manager
 
@@ -23,5 +28,3 @@
 
 TODO: Devo acrescentar pessoas de fora aqui?
 
-    [ ] - Lais Gomes (?)
-    [ ] - Mariana Barboza (?)
