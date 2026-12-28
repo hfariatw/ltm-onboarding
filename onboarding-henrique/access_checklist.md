@@ -17,6 +17,10 @@
 
     [Latam Airlines (eBiz)]
 
+        [Repositories]
+            [] - App
+            [] - Libs
+
         [Testing] 
             [] - TestFlight (iOS)
             [] - Firebase (Android)
@@ -27,6 +31,11 @@
             [] - App Store
 
     [Latam Pass (eLoy)]
+
+        [Repositories]
+            [] - App
+            [] - Libs
+            [] - EMP Core
 
         [Testing] 
             [] - TestFlight (iOS)
