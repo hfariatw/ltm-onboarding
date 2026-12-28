@@ -15,34 +15,38 @@
 
 [Mobile]
 
+    [Product]
+        [OK] - Discovery Workspace
+        [OK] - EMP brain
+
     [Latam Airlines (eBiz)]
 
         [Repositories]
-            [] - App
-            [] - Libs
+            [OK] - App
+            [OK] - Libs
 
         [Testing] 
             [] - TestFlight (iOS)
             [] - Firebase (Android)
 
         [CI/CD & Release] 
-            [] - Bitrise
+            [] - Bitrise (Manu)
             [] - Play Store
             [] - App Store
 
     [Latam Pass (eLoy)]
 
         [Repositories]
-            [] - App
-            [] - Libs
-            [] - EMP Core
+            [OK] - App
+            [OK] - Libs
+            [OK] - EMP Core
 
         [Testing] 
             [] - TestFlight (iOS)
             [] - Firebase (Android)
 
         [CI/CD & Release] 
-            [] - Bitrise
+            [] - Bitrise (Manu)
             [] - Play Store
             [] - App Store
 

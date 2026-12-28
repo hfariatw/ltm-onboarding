@@ -1,3 +1,23 @@
+[First 30 Days]
+
+    [Team Sheet: https://docs.google.com/spreadsheets/d/1u6OMDUcM-1P7P1Jiu1NM9LMJN1XWkQOKwKYNtDNqYPA/edit?gid=0#gid=0]
+
+        [OK] - Fill your information in the "Team Info" tab.
+        [OK] - Fill your Performance Partner and Additional Partners in the "Team y Additional"tag.
+
+    [Meet the team]        
+
+        [] - Complete meetings_checklist.md
+
+    [Accesses]
+
+        [AI: https://catalog.cosmos.appslatam.com/pages/genai/codeen/quickstart]
+            [] - Install Codeen
+    
+ 
+[First 60 Days]
+
+
 [Welcome & Context]
 
     [ ] - Team overview (eBiz + eLoy)
@@ -10,7 +30,6 @@
     [ ] - Prerequisites and environment setup
     [ ] - Environment variables and access
     [ ] - Running the app (iOS / Android)
-
 
 [Tools & Access]
 
