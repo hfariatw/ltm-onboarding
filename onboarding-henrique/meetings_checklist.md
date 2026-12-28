@@ -11,7 +11,7 @@
     [X] - Camila Pinto: Senior Grade Dev.
     [ ] - Luciene Clemente: Senior Grade Dev.
     [ ] - Manuella Vieira: Consultant Dev.
-    [ ] - Loreba Ribeiro: Consultant Dev.
+    [ ] - Lorena Ribeiro: Consultant Dev.
     [X] - George Yaguana: Associate Grade Dev.
     [ ] - Juan Carrillo: Associate Grade Dev.
 
