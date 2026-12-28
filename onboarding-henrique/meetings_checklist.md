@@ -1,7 +1,7 @@
 [Account Leadership]
 
-    [ ] - Lais Gomes (?)
-    [ ] - Mariana Barboza (?)
+    [ ] - Lais Gomes
+    [ ] - Mariana Barboza
 
 [EMP Leadership]
 
@@ -26,5 +26,4 @@
     [X] - Nathalia Temudo: Backend Lead
     [ ] - Thiago Vermelho Buosi: Senior Grade Dev
 
-TODO: Devo acrescentar pessoas de fora aqui?
 
