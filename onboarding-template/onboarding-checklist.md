@@ -7,10 +7,10 @@ Each item: **what**, **done when**, and **ask** (who unblocks it).
 ## Week 1
 
 ### Accesses
-- [ ] Request AI access first (Codeen), the most important access of all: it speeds up everything that follows. See the [Codeen quickstart](https://catalog.cosmos.appslatam.com/pages/genai/codeen/quickstart). Done when: Codeen is installed and answers a prompt in your editor. Ask: `<access owner>`
-- [ ] Check your GitLab access, vital for every repository. Done when: you can sign in and see the team's groups and repositories. Ask: `<access owner>`
-- [ ] Check your access to the spinal cord (`emp-discovery-workspace`) and brain (`emp-brain`) repositories, both vital. Done when: you can open both repositories on GitLab. Ask: `<access owner>`
-- [ ] Request the remaining accesses in `access-checklist.md`. Done when: all accesses are granted. Ask: `<access owner>`
+- [ ] Request AI access first (Codeen), the most important access of all: it speeds up everything that follows. See the [Codeen quickstart](https://catalog.cosmos.appslatam.com/pages/genai/codeen/quickstart). Done when: Codeen is installed and answers a prompt in your editor. Ask: `<lead>` or `<buddy>`
+- [ ] Check your GitLab access, vital for every repository. Done when: you can sign in and see the team's groups and repositories. Ask: `<lead>` or `<buddy>`
+- [ ] Check your access to the spinal cord (`emp-discovery-workspace`) and brain (`emp-brain`) repositories, both vital. Done when: you can open both repositories on GitLab. Ask: `<lead>` or `<buddy>`
+- [ ] Request the remaining accesses in `access-checklist.md`. Done when: all accesses are granted. Ask: `<lead>` or `<buddy>`
 
 ### Accounts and context
 - [ ] Clone the team's spinal cord (`emp-discovery-workspace`) and brain (`emp-brain`) side by side in the same parent folder. Done when: both repos are on your machine and up to date. Ask: `<lead>`
@@ -21,9 +21,6 @@ Each item: **what**, **done when**, and **ask** (who unblocks it).
 - [ ] Complete `meetings-checklist.md`. Done when: leadership and your direct squad are met
 
 ### Local setup
-Common prerequisites first, then one setup per repository. Never commit secrets: environment variables come from `<owner>`.
-
-- [ ] Prerequisites and environment (`<tool versions>`). Done when: `<command>` succeeds
 
 **eBiz** (app `latamxp-mobile`, core library `latam-mobile-core`)
 - [ ] Clone the repositories and install dependencies. Done when: `<command>` succeeds
