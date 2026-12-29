@@ -7,16 +7,16 @@ A checklist-based onboarding for a new engineer joining `<TEAM>`. Draft extracte
 | File | Purpose |
 |---|---|
 | `onboarding-checklist.md` | The plan by time (week 1, 30, 60, 90 days) and by topic |
-| `access-checklist.md` | Every system, who grants it, lead time, how to verify it |
-| `meetings-checklist.md` | People to meet, what to ask each one |
+| `access-checklist.md` | The systems you need access to |
+| `meetings-checklist.md` | People to meet |
 | `friction-log.md` | Running log of what was missing, wrong or slow. Feeds the next version of this template |
 
 ## How to use
 
 **New joiner**
 1. Copy this folder to `onboarding-<your-name>/` (outside the template).
-2. Day 1: request every access in `access-checklist.md`. Lead times are long, so start them first.
-3. Tick items as `- [x]` and add the date in the notes column.
+2. Request the accesses in `access-checklist.md` early: they can take time to be granted.
+3. Tick items as `- [x]` as you go.
 4. Log every snag in `friction-log.md` as it happens, one line each.
 
 **Lead / buddy**
