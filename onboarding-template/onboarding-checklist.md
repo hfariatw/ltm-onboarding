@@ -2,21 +2,38 @@
 
 Start date: `<date>` · Lead: `<name>` · Buddy: `<name>`
 
-Each item: **what**, **done when**, and **ask** (who unblocks it). Order matters: accounts, repos, local setup, CI and stores, backend.
+Each item: **what**, **done when**, and **ask** (who unblocks it).
 
 ## Week 1
 
 ### Accounts and context
-- [ ] Request all accesses in `access-checklist.md` (day 1). Done when: every request has a ticket or message and a date. Ask: `<access owner>`
+- [ ] Request all accesses in `access-checklist.md`. Done when: all accesses are granted. Ask: `<access owner>`
 - [ ] Team overview: products, structure, key contacts. Done when: you can draw the team and the products on one page. Ask: `<lead>`
 - [ ] Domain glossary and acronyms. Done when: you have a personal glossary of at least `<N>` terms. Ask: `<buddy>`
-- [ ] Fill in the team sheet (info, performance partner, additional partners). Done when: your row is complete. Link: `<team sheet URL>`
+- [ ] Fill in the [team sheet](https://docs.google.com/spreadsheets/d/1u6OMDUcM-1P7P1Jiu1NM9LMJN1XWkQOKwKYNtDNqYPA/edit?gid=0#gid=0) (info, performance partner, additional partners). Done when: your row is complete.
 
 ### Local setup
+Common prerequisites first, then one setup per repository. Never commit secrets: environment variables come from `<owner>`.
+
 - [ ] Prerequisites and environment (`<tool versions>`). Done when: `<command>` succeeds
-- [ ] Environment variables and secrets, obtained from `<owner>`, never from files in git. Done when: the app starts with no missing-variable errors
-- [ ] Run the app on iOS. Done when: a debug build runs on a simulator and device, and you can sign in to `<env>`
-- [ ] Run the app on Android. Done when: same as above
+
+**eBiz** (app `latamxp-mobile`, core library `latam-mobile-core`)
+- [ ] Clone the repositories and install dependencies. Done when: `<command>` succeeds
+- [ ] Environment variables and access (`<owner>`). Done when: the app starts with no missing-variable errors
+- [ ] Run on iOS. Done when: a debug build runs on a simulator and a device, and you can sign in to `<env>`
+- [ ] Run on Android. Done when: same as iOS
+
+**eLoy** (app `effp-mobile-app`)
+- [ ] Clone the repository and install dependencies. Done when: `<command>` succeeds
+- [ ] Environment variables and access (`<owner>`). Done when: the app starts with no missing-variable errors
+- [ ] Run on iOS. Done when: a debug build runs on a simulator and a device, and you can sign in to `<env>`
+- [ ] Run on Android. Done when: same as iOS
+
+**emp-core** (`effp-mobile-core`, package `@latam-pass-mobile/core`)
+- [ ] Clone the repository and install dependencies. Done when: `<command>` succeeds
+- [ ] Build and test the library. Done when: `<command>` passes
+- [ ] Link the local core into an app (eLoy and eBiz). Done when: a change in the core shows up in the running app
+
 - [ ] Meet the team: start `meetings-checklist.md`. Done when: leadership and your direct squad are met
 
 ### Week 1 outcome
@@ -59,10 +76,12 @@ Each item: **what**, **done when**, and **ask** (who unblocks it). Order matters
 - [ ] Day-30 check-in with the lead and feedback on this template
 
 ## First 60 days
-- [ ] Shadow a release for `<app A>`
-- [ ] Shadow a release for `<app B>`
-- [ ] Release champion for `<app A>` at least once
-- [ ] Release champion for `<app B>` at least once
+- [ ] Shadow an eBiz release
+- [ ] Shadow an eLoy release
+- [ ] Shadow an emp-core release
+- [ ] Release champion for eBiz at least once
+- [ ] Release champion for eLoy at least once
+- [ ] Release champion for emp-core at least once
 - [ ] Day-60 check-in
 
 ## First 90 days
