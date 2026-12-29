@@ -3,22 +3,29 @@
 Meet everyone in your first 30 days. Start with your lead and buddy, then your squad, then adjacent teams.
 
 ## Account leadership
-- [ ] `<name>`, `<role>`
+- [ ] Lais Gomes
+- [ ] Mariana Barboza
 
-## Team leadership
-- [ ] `<name>`, `<role>`
-- [ ] `<name>`, `<role>`
-- [ ] `<name>`, `<role>`
+## EMP leadership
+- [ ] Fernando França: EMP Lead (LATAM)
+- [ ] Cecilia Geraldo: Engineering Team Lead
+- [ ] Luiz Micci: Product Manager
 
-## Mobile team
-- [ ] `<name>`, `<role>`
-- [ ] `<name>`, `<role>`
+## EMP mobile team
+- [ ] Maykon Luis Capellari: Lead Grade Dev.
+- [ ] Camila Pinto: Senior Grade Dev.
+- [ ] Luciene Clemente: Senior Grade Dev.
+- [ ] Manuella Vieira: Consultant Dev.
+- [ ] Lorena Ribeiro: Consultant Dev.
+- [ ] George Yaguana: Associate Grade Dev.
+- [ ] Juan Carrillo: Associate Grade Dev.
 
-## Backend team
-- [ ] `<name>`, `<role>`
+## EMP backend team
+- [ ] Nathalia Temudo: Backend Lead
+- [ ] Thiago Vermelho Buosi: Senior Grade Dev.
 
-## Design, QA and adjacent teams
-- [ ] `<name>`, `<role>`
+## Design
+- [ ] T. Forte
 
 ## Questions worth asking everyone
 - What should I read next?

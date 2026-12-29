@@ -48,30 +48,30 @@ Common prerequisites first, then one setup per repository. Never commit secrets:
 ## First 30 days
 
 ### Tools and access
-- [ ] Source control, pipelines and build system. Done when: you have triggered a pipeline on a branch
-- [ ] API client (`<tool>`). Done when: you made a call against `<env>`
-- [ ] AI tooling and MCP (`<tool>`). Done when: it works in your editor
-- [ ] Cloud console and dashboards (`<tools>`). Done when: you found the dashboard for `<service>`
-- [ ] Beta distribution (iOS and Android). Done when: you installed a beta build
+- [ ] GitLab, pipelines and Bitrise. Done when: you have triggered a pipeline on a branch and seen a Bitrise build
+- [ ] Bruno (API client). Done when: you made a call against `<env>`
+- [ ] Codeen and MCPs: run `setup-cord` in the spinal cord to turn on its MCP. Done when: it works in your editor
+- [ ] GCP and Grafana. Done when: you found the dashboard for `<service>`
+- [ ] Beta distribution: TestFlight (iOS) and Firebase (Android). Done when: you installed a beta build
 
 ### Architecture and strategy
-- [ ] Product strategy (`<doc>`). Done when: you can explain it in two minutes
-- [ ] Module and repository structure (`<doc>`)
-- [ ] Backend and BFF mapping (`<doc>`)
-- [ ] CMS or server-driven UI architecture (`<doc>`)
-- [ ] Notifications (`<doc>`)
+- [ ] One App strategy: `context/strategy` in the spinal cord. Done when: you can explain it in two minutes
+- [ ] EMP discovery and module structure: `context/systems` and `context/Core-technical-decisions/README` in the spinal cord
+- [ ] Backend and BFF mapping: `context/spikes/emp-14-backend-service-mapping` in the spinal cord
+- [ ] CMS and JetView architecture: `context/jetview-introduction` in the spinal cord
+- [ ] Notifications: `context/spikes/emp-111-AppsFlyer-Salesforce-Push` in the spinal cord
 - [ ] Feature flags (`<doc>`). Done when: you can toggle a flag in `<env>`
-- [ ] Read the last `<N>` sprint or code reviews and the active initiative status files
+- [ ] Read the last two show-me-the-code sessions in `reviews/` and the `STATUS.md` of the active initiatives
 
 ### Development workflow
-- [ ] Branching and commit conventions (`<doc>`)
+- [ ] Gitflow, branch and commit conventions (engineering docs portal)
 - [ ] Open a merge request and get pipelines green. Done when: an MR is merged
 - [ ] Code review process: review at least one MR as a reviewer
-- [ ] Build monitoring and release process (`<doc>`)
+- [ ] Bitrise build monitoring and release process: `initiatives/apps-releases/STATUS.md` in the spinal cord
 
 ### Quality and observability
 - [ ] Testing: unit, mutation, E2E (`<doc>`). Done when: you ran each suite locally
-- [ ] Monitoring and alerts (`<tools>`). Done when: you know where an alert for `<service>` would show up
+- [ ] Monitoring and alerts (Grafana and Embrace). Done when: you know where an alert for `<service>` would show up
 
 ### Ceremonies
 - [ ] Facilitate a daily
