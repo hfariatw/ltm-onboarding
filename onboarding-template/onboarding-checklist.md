@@ -6,7 +6,7 @@ Each item: **what**, **done when**, and **ask** (who unblocks it).
 
 ## Week 1
 
-### Access
+### Accesses
 - [ ] Request AI access first (Codeen), the most important access of all: it speeds up everything that follows. See the [Codeen quickstart](https://catalog.cosmos.appslatam.com/pages/genai/codeen/quickstart). Done when: Codeen is installed and answers a prompt in your editor. Ask: `<access owner>`
 - [ ] Check your GitLab access, vital for every repository. Done when: you can sign in and see the team's groups and repositories. Ask: `<access owner>`
 - [ ] Check your access to the spinal cord (`emp-discovery-workspace`) and brain (`emp-brain`) repositories, both vital. Done when: you can open both repositories on GitLab. Ask: `<access owner>`
