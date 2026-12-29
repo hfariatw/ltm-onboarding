@@ -1,6 +1,6 @@
 [Account Leadership]
 
-    [ ] - Lais Gomes
+    [X] - Lais Gomes
     [ ] - Mariana Barboza
 
 [EMP Leadership]
