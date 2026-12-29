@@ -24,9 +24,6 @@ Meet everyone in your first 30 days. Start with your lead and buddy, then your s
 - [ ] Nathalia Temudo: Backend Lead
 - [ ] Thiago Vermelho Buosi: Senior Grade Dev.
 
-## Design
-- [ ] T. Forte
-
 ## Questions worth asking everyone
 - What should I read next?
 - Who else should I talk to?
