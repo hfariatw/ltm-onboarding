@@ -5,8 +5,16 @@
         [OK] - Fill your information in the "Team Info" tab.
         [OK] - Fill your Performance Partner and Additional Partners in the "Team y Additional"tag.
 
-    [Meet the team]        
 
+    [Team Sheet: https://docs.google.com/spreadsheets/d/1u6OMDUcM-1P7P1Jiu1NM9LMJN1XWkQOKwKYNtDNqYPA/edit?gid=0#gid=0]
+        [OK] - Fill your info in the "Team Info" Tab
+        [OK] - Define your additional partners and add them to the "Team Y Additional" Tab
+
+    [Ceremonies]
+        [X] - Facilitar una daily
+        [ ] - Facilitar una retro
+
+    [Meet the team]        
         [] - Complete meetings_checklist.md
 
     [Accesses]
@@ -16,6 +24,9 @@
     
  
 [First 60 Days]
+
+    [ ] - Latam Airlines release champion at least once
+    [ ] - Latam Pass release champion at least once
 
 
 [Welcome & Context]
@@ -63,15 +74,3 @@
     [ ] - Testing (unit, mutation, E2E)
     [ ] - Monitoring (Grafana, alerts, etc.)
 
-[Do On First 30 days]
-
-    [X] - Fill your info in the Team Info Tab of the EMP Team Sheet: https://docs.google.com/spreadsheets/d/1u6OMDUcM-1P7P1Jiu1NM9LMJN1XWkQOKwKYNtDNqYPA/edit?gid=0#gid=0
-    [ ] - Define your additional partners and add them to the Team Y Additional tab of the the team sheet
-
-    [X] - Facilitar una daily
-    [ ] - Facilitar una retro
-
-[Do On First 60 days]
-
-    [ ] - Latam Airlines release champion at least once
-    [ ] - Latam Pass release champion at least once
