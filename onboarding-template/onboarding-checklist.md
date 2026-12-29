@@ -12,6 +12,9 @@ Each item: **what**, **done when**, and **ask** (who unblocks it).
 - [ ] Domain glossary and acronyms. Done when: you have a personal glossary of at least `<N>` terms. Ask: `<buddy>`
 - [ ] Fill in the [team sheet](https://docs.google.com/spreadsheets/d/1u6OMDUcM-1P7P1Jiu1NM9LMJN1XWkQOKwKYNtDNqYPA/edit?gid=0#gid=0) (info, performance partner, additional partners). Done when: your row is complete.
 
+### Meet the team
+- [ ] Complete `meetings-checklist.md`. Done when: leadership and your direct squad are met
+
 ### Local setup
 Common prerequisites first, then one setup per repository. Never commit secrets: environment variables come from `<owner>`.
 
@@ -33,8 +36,6 @@ Common prerequisites first, then one setup per repository. Never commit secrets:
 - [ ] Clone the repository and install dependencies. Done when: `<command>` succeeds
 - [ ] Build and test the library. Done when: `<command>` passes
 - [ ] Link the local core into an app (eLoy and eBiz). Done when: a change in the core shows up in the running app
-
-- [ ] Meet the team: start `meetings-checklist.md`. Done when: leadership and your direct squad are met
 
 ### Week 1 outcome
 - [ ] Check-in with the lead (day 5): blockers, access status, questions
