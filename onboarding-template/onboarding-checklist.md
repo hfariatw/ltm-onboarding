@@ -6,12 +6,16 @@ Each item: **what**, **done when**, and **ask** (who unblocks it).
 
 ## Week 1
 
-### Accounts and context
+### Access
 - [ ] Request AI access first (Codeen), the most important access of all: it speeds up everything that follows. See the [Codeen quickstart](https://catalog.cosmos.appslatam.com/pages/genai/codeen/quickstart). Done when: Codeen is installed and answers a prompt in your editor. Ask: `<access owner>`
+- [ ] Check your GitLab access, vital for every repository. Done when: you can sign in and see the team's groups and repositories. Ask: `<access owner>`
+- [ ] Check your access to the spinal cord (`emp-discovery-workspace`) and brain (`emp-brain`) repositories, both vital. Done when: you can open both repositories on GitLab. Ask: `<access owner>`
+- [ ] Request the remaining accesses in `access-checklist.md`. Done when: all accesses are granted. Ask: `<access owner>`
+
+### Accounts and context
 - [ ] Clone the team's spinal cord (`emp-discovery-workspace`) and brain (`emp-brain`) side by side in the same parent folder. Done when: both repos are on your machine and up to date. Ask: `<lead>`
 - [ ] Get your onboarding context from the spinal cord and the brain: start at `index.md` and `_system/team.md` in the cord, then the `STATUS.md` of the active initiatives, `context/`, and the brain's glossary and recent meetings. Build your own glossary of domain terms and acronyms as you read. Done when: you can draw the team, the products and the active initiatives on one page. Ask: `<lead>`
 - [ ] Fill in the [team sheet](https://docs.google.com/spreadsheets/d/1u6OMDUcM-1P7P1Jiu1NM9LMJN1XWkQOKwKYNtDNqYPA/edit?gid=0#gid=0) (info, performance partner, additional partners). Done when: your row is complete.
-- [ ] Request the remaining accesses in `access-checklist.md`. Done when: all accesses are granted. Ask: `<access owner>`
 
 ### Meet the team
 - [ ] Complete `meetings-checklist.md`. Done when: leadership and your direct squad are met
