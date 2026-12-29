@@ -3,12 +3,12 @@
 Tick each access when it works. Never write tokens, keys or passwords here.
 
 ## Workspaces
-- [ ] Company account
-- [ ] Mail, drive and calendar
-- [ ] Chat
-- [ ] Issue tracker
-- [ ] Engineering docs portal
-- [ ] Other team tools (only if the team uses them)
+- [ ] LATAM account
+- [ ] Google Workspace: Gmail, Drive and Calendar
+- [ ] Slack
+- [ ] Jira (project EMP)
+- [ ] GitLab
+- [ ] Engineering portal (Docusaurus, `eloyalty-engineer-docs`)
 
 ## AI
 - [ ] Codeen
@@ -18,28 +18,29 @@ Tick each access when it works. Never write tokens, keys or passwords here.
 - [ ] Brain repository (`emp-brain`)
 
 ## eBiz
-- [ ] App and libraries repositories
-- [ ] iOS beta distribution
-- [ ] Android beta distribution
-- [ ] CI / build service
-- [ ] Play Store
-- [ ] App Store
+- [ ] Repositories: `latamxp-mobile` (app) and `latam-mobile-core` (library)
+- [ ] TestFlight (iOS)
+- [ ] Firebase App Distribution (Android)
+- [ ] Bitrise
+- [ ] Google Play Console
+- [ ] App Store Connect
 
 ## eLoy
-- [ ] App and libraries repositories
-- [ ] iOS beta distribution
-- [ ] Android beta distribution
-- [ ] CI / build service
-- [ ] Play Store
-- [ ] App Store
+- [ ] Repositories: `effp-mobile-app` (app) and `effp-mobile-core` (library)
+- [ ] TestFlight (iOS)
+- [ ] Firebase App Distribution (Android)
+- [ ] Bitrise
+- [ ] Google Play Console
+- [ ] App Store Connect
 
 ## emp-core
-- [ ] Core repository (`effp-mobile-core`)
+- [ ] Repository: `effp-mobile-core` (`@latam-pass-mobile/core`)
 
 ## Backend and platform
-- [ ] Cloud console
-- [ ] Dashboards and alerts
-- [ ] Firebase
+- [ ] GCP
+- [ ] Grafana
+- [ ] Embrace
+- [ ] Firebase console
 - [ ] JetView: DEV
 - [ ] JetView: INTG
 - [ ] JetView: PROD
