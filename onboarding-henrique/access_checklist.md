@@ -11,7 +11,7 @@
 
 [AI]
 
-    [ ] - Codeen + MCP
+    [X] - Codeen
 
 [Mobile]
 
